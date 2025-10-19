@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>SmartHub — Soluciones en Transporte y Logística</title>
+  <meta name="description" content="SmartHub ofrece gestión integral, tecnología y asesoría para pymes de transporte y logística.">
+  <style>
+    /* Reset / base */
+    :root{
+      --blue-600:#0b76ff;
+      --blue-500:#1e90ff;
+      --blue-50:#f0f8ff;
+      --slate-900:#0f1724;
+      --muted:#6b7280;
+      --max-w:1100px;
+      --radius:14px;
+      --glass: rgba(255,255,255,0.6);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; color:var(--slate-900);background:#ffffff}
+    a{color:var(--blue-600);text-decoration:none}
+    img{max-width:100%;display:block}
+
+    /* Layout container */
+    .container{max-width:var(--max-w);margin:0 auto;padding:28px}
+
+    /* Header */
+    header{border-bottom:1px solid #eef2f7;background:linear-gradient(180deg,#ffffff 0%, #fbfdff 100%)}
+    .nav-row{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo-mark{width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,var(--blue-500),var(--blue-600));display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(14,78,162,0.12)}
+    .logo-mark svg{width:26px;height:26px}
+    .brand-name{font-weight:700}
+    nav ul{display:flex;gap:18px;align-items:center;list-style:none;padding:0;margin:0}
+    nav a{font-size:15px;color:var(--muted)}
+    .btn-primary{background:var(--blue-600);color:#fff;padding:10px 16px;border-radius:10px;border:none;cursor:pointer;font-weight:600}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr;gap:24px;padding:56px 0;align-items:center}
+    .hero h1{font-size:clamp(28px,4vw,44px);line-height:1.03;margin:0}
+    .hero p{color:var(--muted);margin-top:14px;font-size:16px}
+    .kpis{display:flex;gap:18px;margin-top:20px;flex-wrap:wrap}
+    .kpi{display:flex;gap:10px;align-items:center}
+    .kpi .bubble{width:44px;height:44px;border-radius:10px;background:#f8fafc;display:grid;place-items:center;font-size:18px}
+
+    .hero-visual{background:linear-gradient(180deg,#f8fbff 0%, #ffffff 100%);border-radius:18px;padding:22px;box-shadow:0 8px 30px rgba(11,118,255,0.06)}
+    .hero-visual .card{background:linear-gradient(180deg,#ffffff,#f1f9ff);border-radius:12px;padding:18px;margin-bottom:12px}
+
+    /* Services grid */
+    .services{display:grid;grid-template-columns:repeat(1,1fr);gap:18px;margin-top:18px}
+    .service{background:#fff;border:1px solid #eef2f7;padding:18px;border-radius:12px}
+    .service .ico{width:48px;height:48;border-radius:10px;background:linear-gradient(180deg,var(--blue-50),#fff);display:grid;place-items:center;font-size:20px}
+
+    /* About */
+    .about{display:grid;grid-template-columns:1fr;gap:20px;align-items:center;padding:36px 0;background:#fbfdff;border-radius:12px}
+    .about .list{color:var(--muted)}
+
+    /* Testimonials */
+    .testimonials{display:grid;grid-template-columns:repeat(1,1fr);gap:12px}
+    .quote{background:#fff;border:1px solid #eef2f7;padding:16px;border-radius:12px}
+
+    /* Contact / Footer */
+    footer{padding:36px 0;border-top:1px solid #eef2f7}
+    .contact-form{display:grid;grid-template-columns:1fr;gap:12px}
+    .field{padding:12px;border:1px solid #eef2f7;border-radius:10px}
+
+    /* Responsive */
+    @media(min-width:760px){
+      .hero{grid-template-columns:1fr 440px}
+      .services{grid-template-columns:repeat(2,1fr)}
+      .about{grid-template-columns:1fr 1fr}
+      .testimonials{grid-template-columns:repeat(3,1fr)}
+      nav a{font-size:15px}
+    }
+
+    @media(min-width:1100px){
+      .container{padding:48px}
+    }
+
+    /* Utility */
+    .muted{color:var(--muted)}
+    .center{text-align:center}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav-row">
+      <div class="brand">
+        <div class="logo-mark" aria-hidden>
+          <!-- simple hub logo SVG -->
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 3v4" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M12 21v-4" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M4.5 6.5L8.5 9" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M19.5 17.5L15.5 15" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="12" cy="12" r="3.2" stroke="#fff" stroke-width="1.6"/>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-name">SmartHub</div>
+          <div class="muted" style="font-size:12px">Soluciones para transporte y logística</div>
+        </div>
+      </div>
+
+      <nav>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+          <li><button class="btn-primary">Solicitar asesoría</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero -->
+    <section id="inicio" class="hero">
+      <div>
+        <h1>Conecta tu operación con la eficiencia del futuro</h1>
+        <p>SmartHub ayuda a pymes de transporte y logística a optimizar operaciones mediante gestión, tecnología y asesoría. Reduce costes, mejora tiempos y automatiza procesos.</p>
+
+        <div style="margin-top:20px">
+          <a href="#contacto" class="btn-primary" style="margin-right:12px">Comienza ahora</a>
+          <a href="#servicios" style="padding:10px 16px;border-radius:10px;border:1px solid #eef2f7;background:white;display:inline-block;font-weight:600">Ver servicios</a>
+        </div>
+
+        <div class="kpis">
+          <div class="kpi"><div class="bubble">📦</div><div><div style="font-weight:700">+200</div><div class="muted" style="font-size:12px">Operaciones/mes</div></div></div>
+          <div class="kpi"><div class="bubble">🚚</div><div><div style="font-weight:700">120+</div><div class="muted" style="font-size:12px">Flotas gestionadas</div></div></div>
+          <div class="kpi"><div class="bubble">⚙️</div><div><div style="font-weight:700">Integraciones</div><div class="muted" style="font-size:12px">ERP • TMS • APIs</div></div></div>
+        </div>
+      </div>
+
+      <aside class="hero-visual" aria-hidden>
+        <div class="card">
+          <strong>Plataforma + Servicio</strong>
+          <p class="muted" style="margin-top:8px;font-size:14px">Combinamos software de gestión con equipo especializado para garantizar operaciones sin fricciones.</p>
+        </div>
+        <div style="display:flex;gap:10px;align-items:center">
+          <div style="flex:1;background:linear-gradient(180deg,#fff,#eef8ff);padding:14px;border-radius:10px">
+            <div style="font-weight:700">Monitorización en tiempo real</div>
+            <div class="muted" style="font-size:13px;margin-top:8px">Visibilidad completa de rutas y entregas.</div>
+          </div>
+          <div style="width:110px;height:80px;background:linear-gradient(180deg,#e8f4ff,#dfeeff);border-radius:10px;display:grid;place-items:center">📊</div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Services -->
+    <section id="servicios" style="margin-top:26px">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <div>
+          <h2 style="margin:0">Servicios</h2>
+          <p class="muted" style="margin-top:6px">Soluciones a la medida para optimizar cada etapa de tu operación.</p>
+        </div>
+      </div>
+
+      <div class="services" style="margin-top:16px">
+        <article class="service">
+          <div style="display:flex;gap:12px;align-items:center">
+            <div class="ico">🚚</div>
+            <div>
+              <h3 style="margin:0">Gestión de flotas</h3>
+              <p class="muted" style="margin-top:6px">Monitoreo, mantenimiento y planificación de rutas.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="service">
+          <div style="display:flex;gap:12px;align-items:center">
+            <div class="ico">📈</div>
+            <div>
+              <h3 style="margin:0">Optimización logística</h3>
+              <p class="muted" style="margin-top:6px">Minimiza tiempos y costes con algoritmos y experiencia.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="service">
+          <div style="display:flex;gap:12px;align-items:center">
+            <div class="ico">🧭</div>
+            <div>
+              <h3 style="margin:0">Asesoría en transporte</h3>
+              <p class="muted" style="margin-top:6px">Cumplimiento regulatorio y estrategia de operación.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="service">
+          <div style="display:flex;gap:12px;align-items:center">
+            <div class="ico">💻</div>
+            <div>
+              <h3 style="margin:0">Soluciones tecnológicas</h3>
+              <p class="muted" style="margin-top:6px">Integración de TMS, ERP y desarrollos a medida.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="sobre" style="margin-top:36px">
+      <div class="about">
+        <div>
+          <h2 style="margin-top:0">Quiénes somos</h2>
+          <p class="muted">En SmartHub unimos tecnología y experiencia operativa para que las pymes del transporte funcionen mejor. Nuestra misión es simplificar y escalar procesos para que cada cliente entregue a tiempo y con menos coste.</p>
+
+          <ul class="list" style="margin-top:12px">
+            <li>• Proximidad y soporte 24/7</li>
+            <li>• Implementación rápida (onboarding)</li>
+            <li>• Integraciones con sistemas existentes</li>
+          </ul>
+
+          <div style="margin-top:12px"><a href="#contacto" style="padding:10px 14px;border-radius:10px;border:1px solid #eef2f7;background:white;display:inline-block">Conocer casos</a></div>
+        </div>
+        <div style="border-radius:12px;overflow:hidden">
+          <img src="https://images.unsplash.com/photo-1542223616-8e2b0e3e7d76?auto=format&fit=crop&w=1200&q=60" alt="Equipo SmartHub">
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section style="margin-top:36px">
+      <div style="text-align:center">
+        <h2 style="margin-bottom:6px">Testimonios</h2>
+        <p class="muted">Lo que dicen nuestros clientes</p>
+      </div>
+
+      <div class="testimonials" style="margin-top:18px">
+        <blockquote class="quote">“SmartHub transformó nuestra gestión de flota: menos tiempos muertos y menos llamadas de emergencia.”<div class="muted" style="margin-top:8px">— Empresa Transporte 1</div></blockquote>
+        <blockquote class="quote">“Integración rápida con nuestro ERP y mejoras visibles en 30 días.”<div class="muted" style="margin-top:8px">— Transportes La Ruta</div></blockquote>
+        <blockquote class="quote">“Equipo cercano y soporte 24/7 — recomendados al 100%.”<div class="muted" style="margin-top:8px">— Distribuciones Norte</div></blockquote>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Contact / Footer -->
+  <footer id="contacto">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:1fr;gap:18px">
+        <div>
+          <h3 style="margin:0">SmartHub</h3>
+          <p class="muted" style="margin-top:8px">Soluciones integrales para operaciones de transporte y logística.</p>
+          <div class="muted" style="margin-top:10px">📞 +34 600 000 000<br>✉️ hola@smarthub.example</div>
+          <div style="margin-top:10px"><a href="#" class="muted">LinkedIn</a> · <a href="#" class="muted">Twitter</a></div>
+        </div>
+
+        <div>
+          <h4 style="margin:0 0 10px 0">Envíanos un mensaje</h4>
+          <form class="contact-form" onsubmit="event.preventDefault();alert('Gracias — formulario simulado');">
+            <input class="field" placeholder="Nombre" required>
+            <input class="field" placeholder="Empresa">
+            <input class="field" type="email" placeholder="Correo electrónico" required>
+            <textarea class="field" rows="4" placeholder="Mensaje"></textarea>
+            <div><button class="btn-primary" type="submit">Enviar mensaje</button></div>
+          </form>
+        </div>
+      </div>
+
+      <div style="margin-top:22px;text-align:center;color:#9aa3b2;font-size:13px">© 2025 SmartHub — Todos los derechos reservados</div>
+    </div>
+  </footer>
+
+</body>
+</html>
